@@ -58,6 +58,7 @@ Every problem folder contains:
 | [0283-move-zeroes](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0303-range-sum-query-immutable) |
 | [0643-maximum-average-subarray-i](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0877-stone-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0977-squares-of-a-sorted-array) |
@@ -185,6 +186,7 @@ Every problem folder contains:
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
 ## Recursion
 |  |
 | ------- |
@@ -210,4 +212,8 @@ Every problem folder contains:
 |  |
 | ------- |
 | [0064-minimum-path-sum](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0064-minimum-path-sum) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
