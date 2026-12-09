@@ -75,6 +75,7 @@ Every problem folder contains:
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0977-squares-of-a-sorted-array) |
 | [2396-strictly-palindromic-number](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/2396-strictly-palindromic-number) |
@@ -147,6 +148,7 @@ Every problem folder contains:
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0389-find-the-difference](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
 ## Sliding Window
 |  |
 | ------- |
@@ -187,6 +189,7 @@ Every problem folder contains:
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
 ## Recursion
 |  |
 | ------- |
@@ -216,4 +219,5 @@ Every problem folder contains:
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
