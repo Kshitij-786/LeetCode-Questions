@@ -94,6 +94,7 @@ Every problem folder contains:
 | [0012-integer-to-roman](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0070-climbing-stairs) |
+| [0227-basic-calculator-ii](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0227-basic-calculator-ii) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0877-stone-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0877-stone-game) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -146,6 +147,7 @@ Every problem folder contains:
 | [0013-roman-to-integer](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0227-basic-calculator-ii](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0227-basic-calculator-ii) |
 | [0389-find-the-difference](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0389-find-the-difference) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
@@ -187,6 +189,7 @@ Every problem folder contains:
 ## Stack
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
