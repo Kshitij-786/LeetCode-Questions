@@ -138,6 +138,7 @@ Every problem folder contains:
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0278-first-bad-version) |
 ## String
 |  |
 | ------- |
@@ -223,4 +224,8 @@ Every problem folder contains:
 | ------- |
 | [0682-baseball-game](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0844-backspace-string-compare) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Kshitij-786/LeetCode-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
